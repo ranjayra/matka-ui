@@ -1,0 +1,206 @@
+/* Jodi.css */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.jodi-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    padding: 40px 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.jodi-card {
+    max-width: 600px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 28px;
+    padding: 30px 25px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+    text-align: center;
+}
+
+.jodi-card h1 {
+    font-size: 2.2rem;
+    background: linear-gradient(135deg, #11998e, #38ef7d);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #555;
+    font-size: 0.9rem;
+    margin-bottom: 25px;
+    border-bottom: 2px dashed #ddd;
+    padding-bottom: 12px;
+}
+
+.warning-badge {
+    background: #fff3cd;
+    border-left: 5px solid #ffc107;
+    padding: 12px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    font-size: 0.8rem;
+    color: #856404;
+    text-align: left;
+}
+
+.generate-btn {
+    background: linear-gradient(135deg, #11998e, #38ef7d);
+    border: none;
+    padding: 14px 28px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: white;
+    border-radius: 40px;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s, box-shadow 0.2s;
+    width: 100%;
+    margin-bottom: 25px;
+}
+
+.generate-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.3);
+}
+
+.generate-btn:active {
+    transform: translateY(2px);
+}
+
+.result-area {
+    background: #f8f9fa;
+    border-radius: 20px;
+    padding: 20px;
+    margin-top: 10px;
+}
+
+.section-title {
+    font-size: 0.85rem;
+    color: #888;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+
+/* Open Section */
+
+.open-section {
+    background: linear-gradient(135deg, #fceabb, #f8b500);
+    border-radius: 18px;
+    padding: 18px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.open-digits {
+    font-size: 2rem;
+    font-weight: 800;
+    letter-spacing: 8px;
+    margin: 10px 0;
+}
+
+.open-single {
+    font-size: 2.5rem;
+    font-weight: 900;
+    color: #d63031;
+    background: white;
+    display: inline-block;
+    padding: 5px 20px;
+    border-radius: 40px;
+    margin-top: 8px;
+}
+
+
+/* Close Section */
+
+.close-section {
+    background: linear-gradient(135deg, #a1c4fd, #c2e9fb);
+    border-radius: 18px;
+    padding: 18px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.close-digits {
+    font-size: 2rem;
+    font-weight: 800;
+    letter-spacing: 8px;
+    margin: 10px 0;
+}
+
+.close-single {
+    font-size: 2.5rem;
+    font-weight: 900;
+    color: #0984e3;
+    background: white;
+    display: inline-block;
+    padding: 5px 20px;
+    border-radius: 40px;
+    margin-top: 8px;
+}
+
+
+/* Jodi Result */
+
+.jodi-result {
+    background: linear-gradient(135deg, #1a1a2e, #16213e);
+    border-radius: 18px;
+    padding: 20px;
+    margin-top: 15px;
+}
+
+.jodi-label {
+    color: #aaa;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+}
+
+.jodi-number {
+    font-size: 3.5rem;
+    font-weight: 900;
+    color: #ffd200;
+    text-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+    letter-spacing: 6px;
+    margin: 10px 0;
+}
+
+.jodi-description {
+    font-size: 0.75rem;
+    color: #ccc;
+    margin-top: 8px;
+}
+
+.footer-message {
+    margin-top: 25px;
+    font-size: 0.7rem;
+    color: #aaa;
+    background: #f1f1f1;
+    padding: 12px;
+    border-radius: 12px;
+}
+
+
+/* Responsive */
+
+@media (max-width: 550px) {
+    .jodi-card {
+        padding: 20px 18px;
+    }
+    .open-digits,
+    .close-digits {
+        font-size: 1.5rem;
+        letter-spacing: 5px;
+    }
+    .jodi-number {
+        font-size: 2.5rem;
+        letter-spacing: 4px;
+    }
+}

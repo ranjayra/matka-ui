@@ -1,0 +1,242 @@
+/* SinglePatti.css */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.patti-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #2c1a4d, #1a1a2e, #0f0f23);
+    padding: 40px 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.patti-card {
+    max-width: 650px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 28px;
+    padding: 30px 25px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+    text-align: center;
+}
+
+.patti-card h1 {
+    font-size: 2rem;
+    background: linear-gradient(135deg, #e65c00, #f9d423);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #555;
+    font-size: 0.85rem;
+    margin-bottom: 25px;
+    border-bottom: 2px dashed #ddd;
+    padding-bottom: 12px;
+}
+
+.warning-badge {
+    background: #fff3cd;
+    border-left: 5px solid #ffc107;
+    padding: 12px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    font-size: 0.8rem;
+    color: #856404;
+    text-align: left;
+}
+
+.generate-btn {
+    background: linear-gradient(135deg, #e65c00, #f9d423);
+    border: none;
+    padding: 14px 28px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: white;
+    border-radius: 40px;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s, box-shadow 0.2s;
+    width: 100%;
+    margin-bottom: 25px;
+}
+
+.generate-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.3);
+}
+
+.generate-btn:active {
+    transform: translateY(2px);
+}
+
+.result-area {
+    background: #f8f9fa;
+    border-radius: 20px;
+    padding: 20px;
+    margin-top: 10px;
+    animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.section-title {
+    font-size: 0.85rem;
+    color: #888;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+
+/* Selected Digits Box */
+
+.digits-box {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    border-radius: 20px;
+    padding: 20px;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.digits-large {
+    font-size: 2.5rem;
+    font-weight: 900;
+    letter-spacing: 12px;
+    margin: 15px 0;
+    word-break: break-all;
+}
+
+
+/* Sum Box */
+
+.sum-box {
+    background: #e8eaf6;
+    border-radius: 16px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.sum-value {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #764ba2;
+    margin: 8px 0;
+}
+
+
+/* Single Digit Box */
+
+.single-box {
+    background: #ffe0b2;
+    border-radius: 16px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.single-value {
+    font-size: 3rem;
+    font-weight: 900;
+    color: #e65c00;
+    margin: 8px 0;
+}
+
+
+/* Patti/Panna Result */
+
+.patti-result {
+    background: linear-gradient(135deg, #1a1a2e, #2c1a4d);
+    border-radius: 20px;
+    padding: 22px;
+    margin-top: 10px;
+}
+
+.patti-label {
+    color: #aaa;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+}
+
+.patti-number {
+    font-size: 3rem;
+    font-weight: 900;
+    color: #f9d423;
+    text-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+    letter-spacing: 8px;
+    margin: 10px 0;
+}
+
+.patti-desc {
+    font-size: 0.75rem;
+    color: #ccc;
+    margin-top: 8px;
+}
+
+
+/* Patti Table (Rules) */
+
+.patti-table {
+    margin-top: 25px;
+    background: #f1f1f1;
+    border-radius: 16px;
+    padding: 15px;
+}
+
+.patti-table h4 {
+    color: #333;
+    margin-bottom: 12px;
+    font-size: 0.9rem;
+}
+
+.table-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 8px;
+    font-size: 0.7rem;
+}
+
+.table-item {
+    background: white;
+    padding: 6px;
+    border-radius: 8px;
+    color: #555;
+}
+
+.footer-message {
+    margin-top: 20px;
+    font-size: 0.7rem;
+    color: #aaa;
+    background: #f1f1f1;
+    padding: 12px;
+    border-radius: 12px;
+}
+
+
+/* Responsive */
+
+@media (max-width: 550px) {
+    .patti-card {
+        padding: 20px 18px;
+    }
+    .digits-large {
+        font-size: 1.8rem;
+        letter-spacing: 6px;
+    }
+    .patti-number {
+        font-size: 2rem;
+        letter-spacing: 5px;
+    }
+}

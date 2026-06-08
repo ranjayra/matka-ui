@@ -1,0 +1,61 @@
+.custom-navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 9999;
+    background: #000 !important;
+    padding: 20px 20px;
+}
+
+
+/* CONTENT SPACE */
+
+body {
+    padding-top: 80px;
+}
+
+
+/* FLEX */
+
+.container-fluid {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+/* BUTTONS */
+
+.auth-btn {
+    border: none;
+    padding: 10px 22px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.login {
+    background: #00bcd4;
+    color: white;
+}
+
+.register {
+    background: #9c27b0;
+    color: white;
+}
+
+.logout {
+    background: red;
+    color: white;
+}
+
+
+/* CENTER LOGO */
+
+.mx-text {
+    color: gold;
+    font-size: 32px;
+    font-weight: bold;
+    margin: 0;
+}

@@ -1,0 +1,145 @@
+.gamecards-container {
+    background: #e5e5e5;
+    padding: 15px;
+}
+
+
+/* CARD */
+
+.game-card {
+    background: #efefef;
+    border: 3px solid purple;
+    margin-bottom: 14px;
+    padding: 12px 18px;
+    position: relative;
+    min-height: 125px;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+/* TIME ROW */
+
+.time-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.open-time {
+    color: green;
+}
+
+.close-time {
+    color: darkred;
+}
+
+
+/* CENTER */
+
+.game-center {
+    text-align: center;
+    margin-top: 8px;
+}
+
+.game-center h2 {
+    font-size: 28px;
+    color: #1a001a;
+    margin-bottom: 4px;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.game-center h3 {
+    font-size: 22px;
+    color: #5a1b00;
+    margin: 0;
+}
+
+
+/* BUTTON ROW */
+
+.btn-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+}
+
+
+/* BUTTONS */
+
+.jodi-btn,
+.panel-btn {
+    background: purple;
+    color: white;
+    border: 2px solid #002b00;
+    padding: 8px 16px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+    width: auto;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* LEFT BUTTON */
+
+.jodi-btn {
+    margin-right: auto;
+}
+
+
+/* RIGHT BUTTON */
+
+.panel-btn {
+    margin-left: auto;
+}
+
+
+/* HOVER */
+
+.jodi-btn:hover,
+.panel-btn:hover {
+    background: #6a0dad;
+    transform: scale(1.03);
+}
+
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+    .gamecards-container {
+        padding: 10px;
+    }
+    .game-card {
+        padding: 10px 12px;
+        min-height: auto;
+    }
+    .time-row {
+        font-size: 12px;
+    }
+    .game-center {
+        margin-top: 6px;
+    }
+    .game-center h2 {
+        font-size: 20px;
+    }
+    .game-center h3 {
+        font-size: 16px;
+    }
+    .btn-row {
+        margin-top: 12px;
+    }
+    .jodi-btn,
+    .panel-btn {
+        font-size: 12px;
+        padding: 6px 12px;
+    }
+}

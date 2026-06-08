@@ -1,0 +1,67 @@
+.rates-section {
+    background: #e5e5e5;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.rates-title {
+    font-size: 28px;
+    font-weight: bold;
+    color: black;
+    margin-bottom: 15px;
+}
+
+.rates-subtitle {
+    font-size: 16px;
+    color: black;
+    margin-bottom: 25px;
+    line-height: 1.5;
+}
+
+.rates-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.rate-card {
+    background: linear-gradient(90deg, purple, #6a0dad);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    border-radius: 14px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.left-side {
+    color: white;
+}
+
+.right-side {
+    color: #8cff8c;
+}
+
+.rate-card:hover {
+    transform: scale(1.01);
+}
+
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+    .rates-title {
+        font-size: 22px;
+    }
+    .rates-subtitle {
+        font-size: 14px;
+    }
+    .rate-card {
+        padding: 12px 15px;
+        font-size: 14px;
+    }
+}

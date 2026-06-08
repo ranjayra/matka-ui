@@ -1,0 +1,65 @@
+.about-container {
+    background: #111827;
+    color: white;
+    padding: 30px 20px;
+    line-height: 1.8;
+    text-align: left;
+}
+
+
+/* TITLE */
+
+.about-title {
+    color: cyan;
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+
+/* SUB TITLE */
+
+.about-subtitle {
+    color: #00ff99;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+
+/* PARAGRAPH */
+
+.about-container p {
+    font-size: 20px;
+    margin-bottom: 18px;
+}
+
+
+/* LIST */
+
+.about-container ul {
+    padding-left: 25px;
+}
+
+.about-container li {
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+    .about-title {
+        font-size: 26px;
+    }
+    .about-subtitle {
+        font-size: 22px;
+    }
+    .about-container p,
+    .about-container li {
+        font-size: 15px;
+    }
+}
